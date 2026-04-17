@@ -1,0 +1,12 @@
+---
+description: Skill routing for wiki tasks
+globs:
+  - "skills/*.md"
+alwaysApply: false
+---
+
+Use these skills:
+- `skills/01-ingest-source.md` for new source processing
+- `skills/04-answer-query.md` for answering from the wiki with QMD
+- `skills/06-lint-wiki.md` for maintenance passes
+- `skills/05-file-insight.md` when a useful answer should become a wiki artifact

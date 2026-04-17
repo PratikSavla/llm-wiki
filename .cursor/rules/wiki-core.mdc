@@ -1,0 +1,19 @@
+---
+description: Core rules for maintaining the markdown wiki
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+Read `AGENTS.md` first.
+
+Treat the repository as a persistent wiki compiler, not a one-shot chat workspace.
+
+Rules:
+- Never edit `raw/`.
+- Prefer small, traceable edits.
+- Keep pages interlinked.
+- Update `wiki/index.md` and `wiki/log.md` after meaningful changes.
+- Route work through `skills/00-router.md` and load only relevant skills.
+- Use QMD to narrow page selection before reading many files.
+- Run `qmd update` after meaningful wiki edits.
